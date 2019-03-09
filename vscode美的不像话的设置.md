@@ -1,5 +1,6 @@
 ### 贴图
 图在此，如果觉得不好看，缘尽于此，不必在往下看了。
+![vscode](http://wx1.sinaimg.cn/large/a79b64e6gy1g0wyum0kjvj217h0u0tgt.jpg)
 
 ### 必要的拓展
 
