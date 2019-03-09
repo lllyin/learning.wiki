@@ -4,18 +4,20 @@
 
 
 ### 必要的拓展
-- ESlint 
-- Auto Close Tag
-- Auto Rename Tag
-- Bookmarks
-- Flow Language Support
-- GitLens — Git supercharged
-- Import Cost
-- Material Theme
-- Path Intellisense
-- Prettier - Code formatter
-- VSCode Great Icons
-- ES7 React/Redux/GraphQL/React-Native snippets
+```
+- Auto Close Tag                  自动补全h5/组件标签
+- Auto Rename Tag                 重命名自动补全h5/组件标签
+- Bookmarks                       给你代码逐行打标签，对于长代码标记相当好用
+- Flow Language Support           Flow语法实时校验
+- GitLens — Git supercharged      强大的git管理
+- Import Cost                     显示每个引用的node_module大小，代码体积膨胀一目了然
+- Material Theme                  目前觉得最美的主题，不解释
+- Path Intellisense               目录自动提示补全
+- Prettier - Code formatter       代码一键美容
+- VSCode Great Icons              好看到爆的图标
+- ES7 React/Redux/GraphQL/React-Native snippets  顾名思义
+```
+
 
 
 ### setting.json
