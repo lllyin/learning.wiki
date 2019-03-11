@@ -7,6 +7,8 @@
 拓展不要装太多，一多的话，启动后会加载各个拓展，很容易卡顿，尤其是需要快速打开一个大项目时，为了保持轻量级及好用，装以下一些拓展基本满足开发的所有便捷需求了。
 
 ```
+- ESlint                          ES代码校验
+- Stylelint                       强大的样式校验
 - Auto Close Tag                  自动补全h5/组件标签
 - Auto Rename Tag                 重命名自动补全h5/组件标签
 - Bookmarks                       给你代码逐行打标签，对于长代码标记相当好用
@@ -65,7 +67,15 @@
      // Enables font ligatures
      "editor.fontLigatures": true,
      // Controls if file decorations should use badges.
-     "explorer.decorations.badges": false
+    "explorer.decorations.badges": false,
+    "css.validate": false,
+    "less.validate": false,
+    "scss.validate": false,
+    "stylelint.enable": true,
+    "stylelint.config": {
+        "rules":{
+            "max-nesting-depth": 3
+        }
+    }
  }
-
 ```
