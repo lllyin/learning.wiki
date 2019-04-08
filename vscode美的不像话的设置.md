@@ -50,23 +50,21 @@
         "vue"
     ],
     "prettier.eslintIntegration": true,
+    "prettier.stylelintIntegration": false,
     "prettier.singleQuote": true,
     "prettier.trailingComma": "all",
     "prettier.printWidth": 120,
+    "prettier.jsxBracketSameLine": false,
+    "prettier.endOfLine": "lf",
     "editor.tabSize": 2,
     "javascript.validate.enable": false,
     "flow.useNPMPackagedFlow": false,
     "files.autoSave": "onFocusChange",
     "debug.console.fontSize": 13,
     "terminal.integrated.fontSize": 13,
-    "workbench.colorTheme": "Material Theme Palenight",
-     // Controls the font family.
-    //  "editor.fontFamily": "Operator Mono",
-     // Controls the line height. Use 0 to compute the lineHeight from the fontSize.
-     "editor.lineHeight": 24,
-     // Enables font ligatures
-     "editor.fontLigatures": true,
-     // Controls if file decorations should use badges.
+    "workbench.colorTheme": "Material Theme",
+    "editor.lineHeight": 24,
+    "editor.fontLigatures": true,
     "explorer.decorations.badges": false,
     "css.validate": false,
     "less.validate": false,
@@ -74,8 +72,15 @@
     "stylelint.enable": true,
     "stylelint.config": {
         "rules":{
-            "max-nesting-depth": 3
+            "max-nesting-depth": 4,
+            "length-zero-no-unit": true,
+            "declaration-block-semicolon-newline-after": "always",
+            "declaration-block-no-duplicate-properties": true,
+            "number-leading-zero": "never",
+            "no-unknown-animations": true
         }
-    }
+    },
+    "editor.formatOnSave": false,
+    "breadcrumbs.enabled": true
  }
 ```
